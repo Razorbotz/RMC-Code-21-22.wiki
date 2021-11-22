@@ -21,8 +21,7 @@ sudo apt install virtualbox-guest-dkms virtualbox-guest-x11 virtualbox-guest-uti
 After executing the commands, click on the Devices drop down menu at the top of the virtual machine.  Click on Insert Guest Additions Image, then click Run and enter the password when prompted.  For any issues, please consult this [installation guide](https://linuxhint.com/install_ubuntu_virtualbox_2004/#:~:text=Installing%20VirtualBox%20Guest%20Additions%20on%20Ubuntu%2020.04%20LTS).
 
 ## Installing ROS2
-The project uses the Foxy distribution of ROS2.    After installing the files, follow the [tutorials](https://docs.ros.org/en/foxy/Tutorials.html) to better understand the distribution.
-To install the Foxy distribution of ROS2, use the following Linux terminal commands.
+The project uses the Foxy distribution of ROS2.  To install the Foxy distribution of ROS2 using Debian packages, use the following Linux terminal commands.  To build from source or install on other operating systems, refer to the [Installation Page](https://docs.ros.org/en/foxy/Installation.html).
 
 ### Set locale
 locale  # check for UTF-8
