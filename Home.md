@@ -48,17 +48,21 @@ sudo apt install ros-foxy-desktop
 
 ### Run Some Examples
 Run the following commands in one terminal
+
 source /opt/ros/foxy/setup.bash
+
 ros2 run demo_nodes_cpp talker
 
 In a second terminal, run the following commands
+
 source /opt/ros/foxy/setup.bash
+
 ros2 run demo_nodes_py listener
 
 If you want to build from source or install on a different operating system, please refer to the [installation guide](https://docs.ros.org/en/foxy/Installation.html).
 
 ### Installing glib
-Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot.
+Install the glibmm, gtkmm, and gdkmm libraries to build the control panel for the robot. Please note that these commands were for Ubuntu 18.04 and may be out of date.  They will be updated at a future date.  
 
 sudo apt-get update -y
 
